@@ -39,5 +39,9 @@
  */
 
 function addTwoNumbers(l1: ListNode | null, l2: ListNode | null): ListNode | null {
+    for (let i = 0; i < l1.length; i++) {
+        const element = l1[i];
+        
+    }
     
 };
