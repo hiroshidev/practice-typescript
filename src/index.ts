@@ -59,12 +59,16 @@
 
 function twoSum(nums: number[], target: number): number[] {
     for (let i = 0; i < nums.length; i++) {
-        const element = nums[i];
-         console.log(element);
-        
+        for (let j = i + 1; j < nums.length; j++) {
+            if (nums[i]! + nums[j]! === target) {
+                return [i, j];
+                
+            }
+            
+        }
     }
    
     return[];
 };
 
-twoSum([2,4,11,6,4], 8)
+console.log(twoSum([2,4,5,6,7], 9))
